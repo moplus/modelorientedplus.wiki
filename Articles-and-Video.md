@@ -1,7 +1,8 @@
-Introduction
+# Introduction
 
 To get a general idea on what Mo+ and the Mo+ Solution Builder is, watch Introduction to Mo+ and the Mo+ Solution Builder (http://www.youtube.com/watch?v=X36QGPaS-uU).
-Articles
+
+# Articles
 
 The following articles provide additional information on Mo+:
 Mo+ - A model oriented programming language and IDE for model oriented development - This Code Project article introduces Mo+ and the Mo+ Solution Builder. Some similar content to the home page here, but also provides a low level example on creating and using a code template. (http://www.codeproject.com/Articles/609067/Moplus-A-model-oriented-programming-language-and-I).
@@ -11,7 +12,8 @@ Augmenting Test Driven Development with a Model Oriented Approach - This Code Pr
 Utilizing Model Structures and Data Effectively for Model Oriented Development - This Code Project article delves into how you need to utilize models effectively for model oriented development. Includes step by step examples with 2 completely different model structures. (http://www.codeproject.com/Articles/802800/Utilizing-Model-Structures-and-Data-Effectively-fo).
 Mo+ - Using the Power of Model Oriented Development to Improve a Legacy System (nopCommerce) - This Code Project article shows how Mo+ can improve a legacy system by showing a real world example, the popular nopCommerce open source e-commerce solution. With a day's worth of work, using Mo+ nearly tripled the number of persistence unit tests on the project (from 130-312), and improved the quality, coverage, and consistency of the tests in general. (http://www.codeproject.com/Articles/822867/Moplus-Using-the-Power-of-Model-Oriented-Developme).
 What Should a Model Oriented Programming Language Look Like? - This Code Project article considers the various qualities that a model oriented programming language should have for effective model oriented development. (http://www.codeproject.com/Articles/827601/What-Should-a-Model-Oriented-Programming-Language).
-How To Tutorials
+
+# How To Tutorials
 
 The following tutorials describe how to use Mo+ and the Mo+ Solution Builder, and how to perform various tasks. The lower numbered tutorials cover simpler topics, while higher numbered ones delve deeper into features and capabilities.
 02 Create a Model - Learn how to create a basic solution model (http://www.youtube.com/watch?v=D-S_PGJoTkc).
